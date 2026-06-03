@@ -1,0 +1,17 @@
+# Local Netlify folder
+.netlify
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Environment variables & secrets — NOOIT committen
+.env
+.env.*
+!.env.example
+wachtwoord supabase.txt
+
+# Logs
+*.log
